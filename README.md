@@ -1,1 +1,1 @@
-# lightgame
+# newlampgame
